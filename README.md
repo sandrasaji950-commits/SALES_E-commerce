@@ -32,6 +32,7 @@ The dataset includes:
 
 ## Tools & Technologies
 
+- SQL
 - Python
 - Pandas
 - NumPy
